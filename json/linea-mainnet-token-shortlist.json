@@ -3,12 +3,12 @@
   "tokenListId": "https://raw.githubusercontent.com/Consensys/linea-token-list/main/json/linea-mainnet-token-shortlist.json",
   "name": "Linea Mainnet Token List",
   "createdAt": "2023-07-13",
-  "updatedAt": "2026-08-29",
+  "updatedAt": "2026-12-08",
   "versions": [
     {
       "major": 1,
       "minor": 81,
-      "patch": 0
+      "patch": 1
     }
   ],
   "tokens": [
@@ -22,8 +22,8 @@
       "symbol": "1CHOOSE",
       "decimals": 18,
       "createdAt": "2026-01-04",
-      "updatedAt": "2026-02-16",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/7oNplDT8jL70nhxhHENL0A/318bb1adbd1cadb85d83f0499fa2fbea/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/1choose.jpg"
     },
     {
       "chainId": 59144,
@@ -79,8 +79,8 @@
       "symbol": "ABT",
       "decimals": 18,
       "createdAt": "2025-12-01",
-      "updatedAt": "2025-12-01",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/1jYxqbettZFT8i4cVyFAze/ea5feeb097f94febfc6f89423a80b0bb/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/abt.jpg"
     },
     {
       "chainId": 59144,
@@ -319,8 +319,8 @@
       "symbol": "DUST",
       "decimals": 18,
       "createdAt": "2025-12-31",
-      "updatedAt": "2026-02-16",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/2ufO5OvcM7IvY4cq05MMCJ/9b6804c3450b62dc84f0fc17f778b67a/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/dust.jpg"
     },
     {
       "chainId": 59144,
@@ -332,8 +332,8 @@
       "symbol": "DYSN",
       "decimals": 18,
       "createdAt": "2024-06-17",
-      "updatedAt": "2024-06-17",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/7zXMbzXzaxbjtsWakTqRxa/a1b6d559ef1dee5768146b850ce7c331/Symbol-50_.png",
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/dysn.png",
       "extension": {
         "rootChainId": 1,
         "rootChainURI": "https://etherscan.io/block/0",
@@ -510,8 +510,8 @@
       "symbol": "LDAT",
       "decimals": 18,
       "createdAt": "2026-06-22",
-      "updatedAt": "2026-06-22",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/1yJeLBT8PfDZ752Q6W6Ahd/7a63016d417ed8edd5656b9d4e0ca200/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/ldat.jpg"
     },
     {
       "chainId": 59144,
@@ -559,8 +559,8 @@
       "symbol": "USDL",
       "decimals": 6,
       "createdAt": "2026-07-22",
-      "updatedAt": "2026-07-22",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/ekw4l3V8np3FcXo6lMeY5/67df4116cf4dc351326ccb53c1436db7/linea_usd_logo.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/usdl.png"
     },
     {
       "chainId": 59144,
@@ -846,8 +846,8 @@
       "symbol": "PUPI",
       "decimals": 18,
       "createdAt": "2026-03-08",
-      "updatedAt": "2026-03-26",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/7yjfRa5W6AJUo6XdfOi4NQ/85b069795fba8ba44364f9b1751f2e4e/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/pupi.jpg"
     },
     {
       "chainId": 59144,
@@ -908,8 +908,8 @@
       "symbol": "SHRT",
       "decimals": 18,
       "createdAt": "2025-12-28",
-      "updatedAt": "2026-02-16",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/3Ez4dkRa1nQSNO9fuAdZSY/36697bda38846396c9d75b6504e19e07/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/shrt.jpg"
     },
     {
       "chainId": 59144,
@@ -1009,8 +1009,8 @@
       "symbol": "TATERZ",
       "decimals": 18,
       "createdAt": "2025-11-10",
-      "updatedAt": "2025-11-10",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/1jGcrN7biBE7xE3Qx2PEaN/6964b7dfd9939fc2e765ac0f4e0e0448/Tater_Totz.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/taterz.png"
     },
     {
       "chainId": 59144,
@@ -1200,8 +1200,8 @@
       "symbol": "WRMY",
       "decimals": 18,
       "createdAt": "2025-12-09",
-      "updatedAt": "2025-12-09",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/5ucn47Sy04FShrb8treDqS/aefdc06e6769e2425ee14f8bd9882cf5/image.png"
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/wrmy.jpg"
     },
     {
       "chainId": 59144,
@@ -1231,8 +1231,8 @@
       "symbol": "wDAI",
       "decimals": 18,
       "createdAt": "2024-03-09",
-      "updatedAt": "2024-03-09",
-      "logoURI": "https://images.ctfassets.net/4j2tco9amoqh/4tHtSuU1jJnNMMs9su5d3E/1c05da70f431a7f545c90b70c7d49ef7/wdai_logo.png",
+      "updatedAt": "2026-12-08",
+      "logoURI": "https://raw.githubusercontent.com/Consensys-Incorporated/linea-token-list/main/logo/wdai.png",
       "extension": {
         "rootChainId": 1,
         "rootChainURI": "https://etherscan.io/block/0",
