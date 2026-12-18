@@ -8,8 +8,8 @@ the [Linea Developer Hub](https://developer.linea.build).
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/) v24.22.3 (see [`.nvmrc`](./.nvmrc))
-- [npm](https://docs.npmjs.com/) v12.2.1+ (pinned to `12.2.1` via `packageManager`; install with `npm install -g npm@12.2.1`)
+- [Node.js](https://nodejs.org/) v24.24.0 (see [`.nvmrc`](./.nvmrc))
+- [npm](https://docs.npmjs.com/) v12.2.3+ (pinned to `12.2.3` via `packageManager`; install with `npm install -g npm@12.2.3`)
 
 ## Getting Started
 
